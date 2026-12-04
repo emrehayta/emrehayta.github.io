@@ -1,14 +1,17 @@
 ---
 title: "Introducing FileSpot: File Search for Mac, NAS, and Offline Drives"
 date: 2026-11-25
+lastmod: 2026-12-04
 tags: ["filespot", "macos", "nas", "file-search", "products"]
-description: "FileSpot has been submitted for Mac App Store review: file-name search for Mac, NAS, and offline drives, with free local search and an optional Pro subscription."
+description: "An introduction to FileSpot, now available on the Mac App Store: file-name search for Mac, NAS, and offline drives, with free local search and optional Pro."
 draft: false
 ---
 
-I have submitted **[FileSpot](https://getfilespot.com/en/)** for review in the Mac App Store and am waiting for Apple's response. It is a macOS app for finding files when they are spread across your Mac, network shares, and external drives.
+**Update — 4 December 2026:** FileSpot is now available. [Download it on the Mac App Store](https://apps.apple.com/app/id6836949364) or read the [launch announcement]({{< ref "filespot-mac-app-store-launch" >}}).
 
-This is a first look at the product ahead of release. The place to check its availability is [getfilespot.com](https://getfilespot.com/en/).
+When I first published this introduction, I had submitted **[FileSpot](https://getfilespot.com/en/)** for review and was waiting for Apple's response. It is a macOS app for finding files when they are spread across your Mac, network shares, and external drives.
+
+This article introduces the product and its approach to file search. You can find current product details at [getfilespot.com](https://getfilespot.com/en/).
 
 ## The file exists. But on which drive?
 
@@ -50,12 +53,12 @@ That local approach still works with network storage: reading a connected share 
 
 The free version covers searches on your Mac and connected external drives, filters, Quick Search, and up to three saved searches, with no time limit.
 
-Pro adds network drives and NAS, local indexing and offline search, history, and unlimited saved searches. It will cost **€3.99 per month or €29.99 per year**, with a free trial. These are the listed euro-area prices; the App Store will show local pricing in other countries. Subscriptions can be cancelled through your Apple Account.
+Pro adds network drives and NAS, local indexing and offline search, history, and unlimited saved searches. The website lists **€3.99 per month or €29.99 per year** for the euro area, with a free trial for eligible users. The App Store shows local pricing and trial terms before purchase. Subscriptions can be cancelled through your Apple Account.
 
 The [FileSpot website](https://getfilespot.com/en/) has the full feature comparison and plan details.
 
-## Ahead of the launch
+## Availability
 
 FileSpot requires an **Apple silicon Mac (M1 or later)** and **macOS 26 or later**. It supports English and German.
 
-The app is awaiting review, so there is no confirmed release date yet. I will share the Mac App Store link once it is available. In the meantime, visit **[getfilespot.com](https://getfilespot.com/en/)** for screenshots, product information, and support details.
+FileSpot is now available on the **[Mac App Store](https://apps.apple.com/app/id6836949364)**. Read the [launch announcement]({{< ref "filespot-mac-app-store-launch" >}}) for a short getting-started guide, or visit **[getfilespot.com](https://getfilespot.com/en/)** for screenshots, product information, and support details.
