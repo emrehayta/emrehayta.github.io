@@ -33,6 +33,18 @@ Articles live in `content/posts/<slug>/index.md`. Each article's images live alo
 
 Production builds exclude drafts and future-dated posts. Pushing to `main` starts the GitHub Pages deployment configured in [.github/workflows/hugo.yml](.github/workflows/hugo.yml).
 
+The same workflow rebuilds the site on **Tuesdays and Fridays at 09:17 Europe/Berlin**. GitHub may delay scheduled runs, so publication happens after the scheduled build and deployment finish.
+
+To queue a finished article, set `draft: false` and an explicit future `publishDate` with its timezone offset. Set `date` to the same timestamp so the displayed article date matches publication. Keep `buildFuture = false` for production. The article will be included in the first successful build after its publication time; no additional commit is needed on that day.
+
+Preview queued articles locally with:
+
+```bash
+./hugo-old.sh server -D -F
+```
+
+See [EDITORIAL_PLAN.md](EDITORIAL_PLAN.md) for the current queue. Scheduled builds continue on the configured cadence after this queue is published; they do not generate or publish additional unwritten articles. GitHub disables schedules in public repositories after 60 days without repository activity.
+
 ## Theme
 
 Built with [Blowfish](https://blowfish.page/) by Nuno Coração. See [LICENSE](LICENSE) for the repository's existing license.
